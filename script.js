@@ -1,26 +1,21 @@
-gsap.to("#box", {
-    x: 800,
-    duration: 2,
-    delay: 1,
-    backgroundColor: "blue",
-    rotate: 360,
-    borderRadius: "50%", //spcl char in strings
-    repeat: -1, // 1, 2, or -1 for infinite
-    yoyo: true // false
-})
+const tl = gsap.timeline()
 
-gsap.from("h1", {
-    y:100,
-    duration: 1,
+tl.from("#logo", {
+    x: -20,
     delay: 0.5,
-    stagger: 0.2 // -1 for reverse
+    duration: 1,
+    opacity: 0
 })
 
-// gsap.to("#box", {
-//     x: 800,
-//     duration: 3,
-//     delay: 1,
-//     backgroundColor: "blue",
-//     rotate: 360,
-//     borderRadius: "50%"
-// })
+tl.from("li", {
+    x: 20,
+    duration: 1,
+    opacity: 0,
+    stagger: 0.2
+})
+
+tl.from("h1", {
+    y: -20,
+    duration: 1,
+    opacity: 0,
+})
